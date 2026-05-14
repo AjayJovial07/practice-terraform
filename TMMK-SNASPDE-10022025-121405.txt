@@ -1,0 +1,18 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2025.02.10 12:14:05 =~=~=~=~=~=~=~=~=~=~=~=
+login as: admin
+Using keyboard-interactive authentication.
+Password:
+
+Last login time: 2/10/2025 12:45:33
+TMMK-SNASPDE::> ro 0
+  (rows)
+
+TMMK-SNASPDE::> vol show Department_Shares_TEMA_Plastics_2
+Vserver   Volume       Aggregate    State      Type       Size  Available Used%
+--------- ------------ ------------ ---------- ---- ---------- ---------- -----
+TMMK-SNASPDE-VS2 Department_Shares_TEMA_Plastics_2 aggr1_TMMK_SNASPDE_02 online RW 5.68TB 587.3GB  87%
+
+TMMK-SNASPDE::> exit
+Goodbye
+
+
